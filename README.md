@@ -1,4 +1,4 @@
-# Centurion Gradnja Website
+# Centurion Website
 
 Modern business promotion website developed for a local construction company specializing in ceramic installation, bathroom renovation and interior adaptations.
 
